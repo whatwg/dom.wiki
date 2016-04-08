@@ -14,6 +14,7 @@ Second, we provide this listing of affected sections:
   - The "create an element" algorithm
   - Modifications to changing, appending, removing, and replacing attributes.
 
-Finally, here is a listing of all relevant commits (so far only one):
+Finally, here is a listing of all relevant commits:
 
 - https://github.com/whatwg/dom/commit/7f63535da39a1cbf7f8f68563abc6f05f760990a
+- https://github.com/whatwg/dom/commit/2168da2d46249ce4f03c8d706d1748e54456db17
