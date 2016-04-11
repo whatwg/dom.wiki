@@ -18,3 +18,4 @@ Finally, here is a listing of all relevant commits:
 
 - https://github.com/whatwg/dom/commit/7f63535da39a1cbf7f8f68563abc6f05f760990a
 - https://github.com/whatwg/dom/commit/2168da2d46249ce4f03c8d706d1748e54456db17
+- https://github.com/whatwg/dom/commit/01145a5b2ca7df2fbf36082f799e5de4da80f4fe
