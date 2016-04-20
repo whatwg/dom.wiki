@@ -13,9 +13,16 @@ Second, we provide this listing of affected sections:
   - The "custom element state" concept and related definitions
   - The "create an element" algorithm
   - Modifications to changing, appending, removing, and replacing attributes.
+  - The [`attachShadow()` method](https://dom.spec.whatwg.org/#dom-element-attachshadow) has a provision for custom elements
+- [Interface `DOMImplementation`](https://dom.spec.whatwg.org/#interface-domimplementation):
+  - The [`createHTMLDocument()` method](https://dom.spec.whatwg.org/#dom-domimplementation-createhtmldocument) uses "create an element"
 
 Finally, here is a listing of all relevant commits:
 
 - https://github.com/whatwg/dom/commit/7f63535da39a1cbf7f8f68563abc6f05f760990a
 - https://github.com/whatwg/dom/commit/2168da2d46249ce4f03c8d706d1748e54456db17
 - https://github.com/whatwg/dom/commit/01145a5b2ca7df2fbf36082f799e5de4da80f4fe
+- https://github.com/whatwg/dom/commit/b8d2854152aaabc412063c67bcb4177d8a2607a1
+- https://github.com/whatwg/dom/commit/3536dd95dbc6bad216f414d34de6c6805db67e6f
+- https://github.com/whatwg/dom/commit/5fc5624fb80648de46088cac06864b4048c1981c
+- https://github.com/whatwg/dom/commit/7b42a54ee5876a1767d0a6007f2b9dc32b0034e3
