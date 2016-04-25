@@ -16,6 +16,7 @@ Second, we provide this listing of affected sections:
   - The [`attachShadow()` method](https://dom.spec.whatwg.org/#dom-element-attachshadow) has a provision for custom elements
 - [Interface `DOMImplementation`](https://dom.spec.whatwg.org/#interface-domimplementation):
   - The [`createHTMLDocument()` method](https://dom.spec.whatwg.org/#dom-domimplementation-createhtmldocument) uses "create an element"
+- All throughout the spec: `[CEReactions]` extended attributes are now present
 
 Finally, here is a listing of all relevant commits:
 
@@ -26,3 +27,4 @@ Finally, here is a listing of all relevant commits:
 - https://github.com/whatwg/dom/commit/3536dd95dbc6bad216f414d34de6c6805db67e6f
 - https://github.com/whatwg/dom/commit/5fc5624fb80648de46088cac06864b4048c1981c
 - https://github.com/whatwg/dom/commit/7b42a54ee5876a1767d0a6007f2b9dc32b0034e3
+- https://github.com/whatwg/dom/commit/3cd02d139c159a31fbb400e03932652c72fc7812
