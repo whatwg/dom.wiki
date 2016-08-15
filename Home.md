@@ -1,3 +1,5 @@
+Warning: this is no longer kept up-to-date.
+
 # Custom Elements
 
 Custom elements is a feature that, until recently, was developed as monkeypatches onto various specifications. To help implementers have a consolidated view of how custom elements change the DOM Standard, we have a few resources.
